@@ -1,7 +1,7 @@
 import requests
 import json
 
-MESHTASTIC_API_URL = "localhost:5000"
+MESHTASTIC_API_URL = "http://localhost:5000"
 
 
 def get_messages() -> dict[str, str]:
